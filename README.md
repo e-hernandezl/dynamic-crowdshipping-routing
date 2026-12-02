@@ -18,8 +18,9 @@ Centro de Investigación en Computación (CIC-IPN)
 
 ### ***Research Laboratories***
 
-- Intelligent Geospatial Information Processing Laboratory
 - Networks and Data Science Laboratory
+- Intelligent Geospatial Information Processing Laboratory
+
 
 ### ***Research Objective***
 
